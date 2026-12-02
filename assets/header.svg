@@ -36,7 +36,7 @@
   <g class="mono t">
     <text x="28" y="76" class="line l1"><tspan class="p">➜</tspan> <tspan fill="#58a6ff">~</tspan> whoami</text>
     <text x="28" y="116" class="line l2 big mono">Mustapha Jaye</text>
-    <text x="28" y="142" class="line l3">Software Engineer &amp; Product Builder <tspan class="dim">·</tspan> <tspan class="acc">founder of Stigorigo</tspan> <tspan class="dim">· The Gambia</tspan></text>
+    <text x="28" y="142" class="line l3">Software Engineer &amp; Product Builder <tspan class="dim">·</tspan> <tspan class="acc">founder of Stigorigo Labs</tspan> <tspan class="dim">· The Gambia</tspan></text>
 
     <text x="28" y="182" class="line l4"><tspan class="p">➜</tspan> <tspan fill="#58a6ff">~</tspan> cat focus.txt</text>
     <text x="28" y="206" class="line l5">product engineering · mobile · web platforms · AI integration</text>

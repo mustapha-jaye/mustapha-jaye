@@ -11,12 +11,12 @@
 ---
 
 I'm a software engineer from The Gambia. I like owning a product from end to end: the data model, the API, the app, and the launch.
-I also founded **[Stigorigo](https://stigorigo.com)**, where I lead design and engineering on client work.
+I also founded **[Stigorigo Labs](https://stigorigo.com)**, where I lead design and engineering on client work.
 
 ```text
 $ cat ~/now.md
 - building    Minimart: offline-first POS & inventory for small shops (iOS / Android)
-- leading     engineering at Stigorigo
+- leading     engineering at Stigorigo Labs
 - obsessing   over fast pages on slow networks and low-end phones
 ```
 
